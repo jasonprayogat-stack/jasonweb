@@ -404,6 +404,8 @@ h1, h2, h3 { color: var(--ink); line-height: 1.15; letter-spacing: -0.02em; }
 .project-thumb.g6 { background: linear-gradient(135deg, #1e293b, #94a3b8); }
 .project-thumb { font-size: 2rem; }
 .project-status { display: inline-block; margin-top: 0.7rem; font-size: 0.78rem; font-weight: 700; color: var(--blue-dark); background: var(--blue-tint); padding: 0.25rem 0.6rem; border-radius: 999px; }
+.project-status.live { color: #166534; background: #dcfce7; }
+a.project-card { cursor: pointer; }
 
 .project-body { padding: 1.5rem 1.5rem 1.7rem; flex: 1; display: flex; flex-direction: column; }
 
