@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Jason Prayoga Tjendratama</title>
+  <meta name="description" content="Apps and projects built by Jason Prayoga Tjendratama.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">Jason<span>.</span>PT</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+        <li><a href="journey.html">Journey</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Portfolio</span>
+      <h1>Things I've built</h1>
+      <p>Apps I've built to solve my own problems as a student — all still in progress, and that's fine.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <!--
+        ✏️ TO ADD A SCREENSHOT OR LIVE LINK LATER:
+        - Replace the .project-thumb div with
+          <img src="assets/img/your-screenshot.png" alt="..." style="aspect-ratio:16/10;object-fit:cover;width:100%;">
+        - Wrap the card in <a href="LINK"> ... </a> once it's deployed somewhere
+      -->
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-thumb g1">🧠</div>
+          <div class="project-body">
+            <h3>NeuroExam</h3>
+            <p>A pocket-guide PWA for the neurological examination — flip cards for each test, plus an interactive 3D model to explore. Built so I'd always have Bates' exam steps in my pocket on the wards.</p>
+            <div class="tag-row">
+              <span class="tag">PWA</span>
+              <span class="tag">Three.js</span>
+              <span class="tag">Offline-first</span>
+            </div>
+            <span class="project-status">In progress</span>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-thumb g2">🩺</div>
+          <div class="project-body">
+            <h3>OSCE Trainer</h3>
+            <p>Practice OSCE stations against an AI simulated patient — voice-based history taking, a simulated physical exam, and automatic scoring against a checklist. Neurology-focused, in Bahasa Indonesia.</p>
+            <div class="tag-row">
+              <span class="tag">Gemini AI</span>
+              <span class="tag">Voice</span>
+              <span class="tag">Bahasa Indonesia</span>
+            </div>
+            <span class="project-status">In progress</span>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-thumb g3">🏥</div>
+          <div class="project-body">
+            <h3>Synapse Clinic</h3>
+            <p>My own neurology clinic simulator: take a history, run exams and tests, commit to a diagnosis and plan, then live with the consequences and a structured debrief. AI-roleplayed patients, hand-authored medical cases.</p>
+            <div class="tag-row">
+              <span class="tag">Gemini AI</span>
+              <span class="tag">Game design</span>
+              <span class="tag">Neurology</span>
+            </div>
+            <span class="project-status">In progress</span>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-thumb g4">🀄</div>
+          <div class="project-body">
+            <h3>ShuoBa</h3>
+            <p>A Mandarin speaking-practice app I built for my own studying — real-time conversation practice with pinyin and translation toggles and an in-app quick-translate box for when I run out of vocabulary mid-chat.</p>
+            <div class="tag-row">
+              <span class="tag">Gemini AI</span>
+              <span class="tag">Speech</span>
+              <span class="tag">Mandarin</span>
+            </div>
+            <span class="project-status">In progress</span>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-thumb g5">💎</div>
+          <div class="project-body">
+            <h3>Jade Vault (玉库)</h3>
+            <p>A deliberately addictive HSK 5 study game — gacha-style collection loop, pity counters, streaks, and daily quests, all wrapped around vocab, listening, and sentence drills. Built to make grinding vocabulary actually fun.</p>
+            <div class="tag-row">
+              <span class="tag">Game design</span>
+              <span class="tag">HSK 5</span>
+              <span class="tag">Gacha mechanics</span>
+            </div>
+            <span class="project-status">In progress</span>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-thumb g6">🤖</div>
+          <div class="project-body">
+            <h3>Pandai</h3>
+            <p>A web app that teaches company employees how to use AI tools at work — configurable per company, with lessons, quizzes, practice scenarios, a prompt library, and an admin dashboard.</p>
+            <div class="tag-row">
+              <span class="tag">Supabase</span>
+              <span class="tag">Gemini AI</span>
+              <span class="tag">Multi-tenant</span>
+            </div>
+            <span class="project-status">In progress</span>
+          </div>
+        </article>
+      </div>
+      <p class="coming-soon-note reveal">
+        🚧 All of these are still works in progress — none are polished or deployed yet, but I'd rather show the process than wait for perfect.
+      </p>
+    </div>
+  </section>
+
+  <section class="section tinted">
+    <div class="container">
+      <div class="cta-band reveal">
+        <h2>Curious about how I got into building?</h2>
+        <p>The story of a medical student who started writing code.</p>
+        <a class="btn btn-primary" href="journey.html">Read my journey</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand" href="index.html">Jason<span>.</span>PT</a>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="journey.html">Journey</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="footer-copy">© <span id="year"></span> Jason Prayoga Tjendratama. Built with curiosity.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

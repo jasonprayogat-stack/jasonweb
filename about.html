@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Jason Prayoga Tjendratama</title>
+  <meta name="description" content="Who is Jason Prayoga Tjendratama? Medical student excited about AI and tech, self-taught app builder, foodie, and traveler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">Jason<span>.</span>PT</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="journey.html">Journey</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <span class="eyebrow">About me</span>
+      <h1>Who am I?</h1>
+      <p>The short version: a medical student who can't stop learning new things.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container about-grid">
+      <div class="about-photo reveal">
+        <img src="assets/img/portrait.jpg" alt="Jason Prayoga Tjendratama outdoors">
+      </div>
+      <div class="about-text reveal">
+        <h2>Hello — I'm Jason.</h2>
+        <p>
+          I'm a medical student currently in my clinical years, rotating through the
+          hospital wards where textbooks finally turn into real patients and real
+          decisions. Neurology has captured my attention more than anything else —
+          there's something irresistible about localizing a lesion with nothing but a
+          careful history and a physical exam.
+        </p>
+        <p>
+          Beyond medicine, I'm genuinely excited about where AI and technology are
+          heading. I love curiously experimenting with how it can fit into my everyday
+          life — using it to solve my own problems and to create things, whether that's
+          a small tool, a study game, or an app I just wanted to exist. It's not
+          polished, professional work; it's curiosity that turned into building.
+        </p>
+        <p>
+          Outside the hospital and the screen, I'm always chasing good food and new
+          places to travel — with the occasional rock climb or waterfall trek thrown
+          in when I need to reset.
+        </p>
+        <div class="chip-row">
+          <span class="chip">🩺 Clinical medicine</span>
+          <span class="chip">🧠 Neurology</span>
+          <span class="chip">🤖 AI &amp; tech</span>
+          <span class="chip">💻 App building</span>
+          <span class="chip">🍜 Foodie</span>
+          <span class="chip">✈️ Travel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tinted">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Video</span>
+        <h2 class="section-title">Meet me in motion</h2>
+        <p class="section-sub">A short introduction video is on its way.</p>
+      </div>
+      <!--
+        ✏️ WHEN YOUR VIDEO IS READY:
+        1. Put the file at assets/video/intro.mp4  (or use a YouTube link)
+        2. Replace the <div class="video-placeholder"> block below with:
+           <video controls poster="assets/img/hero-waterfall.jpg" style="width:100%;border-radius:20px;">
+             <source src="assets/video/intro.mp4" type="video/mp4">
+           </video>
+        For YouTube instead:
+           <iframe style="width:100%;aspect-ratio:16/9;border:0;border-radius:20px;"
+             src="https://www.youtube.com/embed/YOUR_VIDEO_ID" allowfullscreen></iframe>
+      -->
+      <div class="video-placeholder reveal">
+        <div>
+          <div class="play">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+          <h3>Intro video coming soon</h3>
+          <p>I'm working on a short video so you can get to know me beyond the text.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand" href="index.html">Jason<span>.</span>PT</a>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="journey.html">Journey</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="footer-copy">© <span id="year"></span> Jason Prayoga Tjendratama. Built with curiosity.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
